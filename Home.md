@@ -1,8 +1,11 @@
 Welcome to the recheck-web wiki!
 
-# How to Build the project
+# How to Build and Deploying the project locally 
 
-
+To trigger a deployment via Travis CI, you have to skip JAR signing locally:
+```
+mvn release:prepare -Darguments="-Dgpg.skip=true"
+```
 
 # How to create / update the readme video/gif
  * Create a video e.g. using Eclipse and QuickTime
